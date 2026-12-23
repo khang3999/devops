@@ -12,6 +12,7 @@ on:
     paths:
       - "frontend/**"
       - ".github/workflows/fe-ci.yml"
+  workflow_dispatch:
 jobs:
   j-build:
     runs-on: ubuntu-latest
